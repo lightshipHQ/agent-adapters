@@ -1,0 +1,21 @@
+{
+  "platform": "devrev",
+  "harbor_version": "0.28",
+  "api_version": "v1",
+  "auth_method": "env",
+  "env_vars": [
+    "DEVREV_API_BASE",
+    "DEVREV_API_TOKEN",
+    "DEVREV_AGENT_ID",
+    "DEVREV_WEBHOOK_ID",
+    "WAITER_BASE_URL",
+    "WEBHOOK_PUBLIC_URL",
+    "MCP_PUBLIC_URL",
+    "CALLBACK_METHOD"
+  ],
+  "mcp_method": "public_tunnel",
+  "callback_method": "webhook_tunnel",
+  "capabilities": ["hosted"],
+  "docs_url": "https://developer.devrev.ai",
+  "status": "maintained"
+}

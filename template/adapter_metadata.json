@@ -1,0 +1,20 @@
+{
+  "platform": "<platform>",
+  "harbor_version": "",
+  "api_version": "v1",
+  "auth_method": "env",
+  "env_vars": [
+    "PLATFORM_API_BASE",
+    "PLATFORM_API_TOKEN",
+    "PLATFORM_AGENT_ID",
+    "WAITER_BASE_URL",
+    "WEBHOOK_PUBLIC_URL",
+    "MCP_PUBLIC_URL",
+    "CALLBACK_METHOD"
+  ],
+  "mcp_method": "public_tunnel",
+  "callback_method": "webhook_tunnel",
+  "capabilities": ["hosted"],
+  "docs_url": "",
+  "status": "candidate"
+}
