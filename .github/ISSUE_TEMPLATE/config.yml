@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security
+    url: https://github.com/lightshipHQ/agent-adapters/security/advisories/new
+    about: Report a committed token or other secret in private.

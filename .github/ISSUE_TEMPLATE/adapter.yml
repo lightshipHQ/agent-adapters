@@ -1,0 +1,27 @@
+name: New platform
+description: Ask for an adapter that is not in this repository yet.
+title: "platform: "
+labels: ["adapter"]
+body:
+  - type: input
+    id: platform
+    attributes:
+      label: Platform slug
+      description: Short name, such as elevenlabs.
+      placeholder: elevenlabs
+    validations:
+      required: true
+  - type: input
+    id: docs
+    attributes:
+      label: Public docs
+      description: Link to the platform's own API docs.
+    validations:
+      required: true
+  - type: textarea
+    id: callback
+    attributes:
+      label: How a run finishes
+      description: Does the platform call back on a webhook, or does the response come back on the same request?
+    validations:
+      required: true

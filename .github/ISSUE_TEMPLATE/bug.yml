@@ -1,0 +1,27 @@
+name: Bug
+description: A maintained adapter does not match the platform's public docs.
+title: "bug: "
+labels: ["bug"]
+body:
+  - type: input
+    id: platform
+    attributes:
+      label: Platform
+      placeholder: devrev
+    validations:
+      required: true
+  - type: input
+    id: harbor
+    attributes:
+      label: Harbor version
+      description: Output of harbor --version.
+      placeholder: 0.28.0
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Leave out tokens, customer names, and task text.
+    validations:
+      required: true
